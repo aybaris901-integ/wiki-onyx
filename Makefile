@@ -1,4 +1,4 @@
-NODE_BIN := $(HOME)/.nvm/versions/node/v26.13.0/bin
+NODE_BIN := $(HOME)/.nvm/versions/node/v26.15.1/bin
 export PATH := $(NODE_BIN):$(PATH)
 
 .PHONY: setup index agent frontend bridge dev test
